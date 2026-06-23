@@ -1,0 +1,28 @@
+RewriteEngine On
+
+# Set default homepage
+DirectoryIndex index.html index.php
+
+# Allow direct access to existing files
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+# Remove .php extension
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^([^/]+)$ $1.php [L]
+
+# Map /properties to property-search.php
+RewriteRule ^properties/?$ property_search.php [L,QSA]
+
+# SEO-friendly property details
+RewriteRule ^properties/details/?$ properties/details.php [L,QSA]
+
+# /properties/123 → details.php?id=123
+RewriteRule ^properties/([0-9]+)/?$ properties/details.php?id=$1 [L,QSA]
+
+# /properties/city/type/id → details.php with query strings
+RewriteRule ^properties/([^/]+)/([^/]+)/([0-9]+)/?$ properties/details.php?city=$1&type=$2&id=$3 [L,QSA]
+
+# Disable directory listing
+Options -Indexes

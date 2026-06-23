@@ -1,0 +1,564 @@
+.property-details {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+  margin-top: 150px;
+}
+
+.property-title {
+  font-size: 2rem;
+  color: var(--logo-blue);
+  margin-bottom: 10px;
+}
+
+.property-price {
+  font-size: 1.5rem;
+  color: var(--logo-red);
+  margin-bottom: 15px;
+}
+
+.property-meta {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+
+
+.property-gallery img {
+  height: 200px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.property-description {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.property-amenities ul {
+  list-style: none;
+  padding: 0;
+}
+
+.property-amenities li::before {
+  content: "✔";
+  margin-right: 8px;
+  color: var(--logo-blue);
+}
+
+.agent-info {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #f9f9f9;
+  margin-top: 20px;
+}
+
+.agent-info h3 {
+  margin-top: 0;
+  color: var(--logo-blue);
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: var(--logo-blue);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.back-btn:hover {
+  background: var(--logo-red);
+}
+
+
+  /* Lightbox */
+    .lightbox {
+        display: none;
+        position: fixed;
+        z-index: 1000;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.85);
+        align-items: center;
+        justify-content: center;
+    }
+
+    .lightbox img {
+        max-width: 90%;
+        max-height: 80%;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+        animation: zoomIn 0.3s ease;
+    }
+
+    .lightbox-close,
+    .lightbox-prev,
+    .lightbox-next {
+        position: absolute;
+        color: #fff;
+        font-size: 36px;
+        font-weight: bold;
+        cursor: pointer;
+        user-select: none;
+        transition: 0.3s;
+    }
+
+    .lightbox-close {
+        top: 20px;
+        right: 40px;
+        font-size: 40px;
+    }
+
+    .lightbox-prev,
+    .lightbox-next {
+        top: 50%;
+        transform: translateY(-50%);
+        padding: 12px;
+        background: rgba(0, 0, 0, 0.3);
+        border-radius: 50%;
+    }
+
+    .lightbox-prev {
+        left: 20px;
+    }
+
+    .lightbox-next {
+        right: 20px;
+    }
+
+    .lightbox-prev:hover,
+    .lightbox-next:hover,
+    .lightbox-close:hover {
+        color: var(--logo-blue);
+        background: rgba(0, 0, 0, 0.5);
+    }
+
+    @keyframes zoomIn {
+        from {
+            transform: scale(0.7);
+            opacity: 0;
+        }
+
+        to {
+            transform: scale(1);
+            opacity: 1;
+        }
+    }
+
+    /* Modal */
+    .modal {
+        display: none;
+        position: fixed;
+        z-index: 1001;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.6);
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        overflow-y: auto;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .modal.show {
+        display: flex;
+        opacity: 1;
+    }
+
+    .modal-content {
+        background: #fff;
+        padding: 30px 25px;
+        border-radius: 12px;
+        max-width: 500px;
+        width: 100%;
+        text-align: center;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        position: relative;
+        transform: translateY(-20px);
+        transition: transform 0.3s ease;
+    }
+
+    .modal.show .modal-content {
+        transform: translateY(0);
+    }
+
+    .close-btn {
+        position: absolute;
+        top: 15px;
+        right: 20px;
+        font-size: 30px;
+        cursor: pointer;
+        color: #333;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .close-btn:hover {
+        color: var(--logo-red);
+    }
+
+    /* Interest Button */
+    .interest-btn {
+        display: block;
+        margin: 30px auto;
+        padding: 12px 25px;
+        font-size: 16px;
+        font-weight: 600;
+        background: var(--logo-red);
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .interest-btn:hover {
+        opacity: 0.85;
+    }
+
+    /* Form */
+    #enquiryForm input,
+    #enquiryForm textarea,
+    #enquiryForm button {
+        width: 100%;
+        margin-bottom: 15px;
+        padding: 10px 12px;
+        font-size: 14px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        box-sizing: border-box;
+    }
+
+    #enquiryForm button {
+        background: var(--logo-red);
+        color: #fff;
+        font-weight: 600;
+        border: none;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    #enquiryForm button:hover {
+        opacity: 0.85;
+    }
+
+    
+    
+    /* Styling for the new "Recently Viewed" section in the sidebar */
+.property-details-sidebar .recently-viewed {
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin-top: 40px; /* Adds space between this and the section above it */
+}
+
+/* Ensure the cards are styled correctly to fit */
+.property-details-sidebar .recent-list {
+    display: flex;
+    flex-direction: column; /* Stack the recently viewed cards vertically */
+    gap: 15px;
+}
+
+/* Container for the Two-Column Layout */
+.property-content-layout {
+    display: flex;
+    flex-direction: column; /* Stacks columns by default for mobile */
+    gap: 40px; /* Space between the main content and the sidebar */
+}
+
+/* Main Content Area */
+.property-details-main {
+    flex: 1; /* Takes up available space */
+}
+
+/* Sidebar Area */
+.property-details-sidebar {
+    flex-shrink: 0; /* Prevents the sidebar from shrinking */
+    width: 100%; /* Full width on mobile */
+}
+
+/* The advertisement section styling from before */
+.similar-properties-section {
+    padding: 30px; /* Adjust padding to fit sidebar */
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.property-carousel {
+    flex-direction: column; /* Stacks cards vertically in the sidebar */
+    gap: 15px; /* Adjust spacing */
+}
+
+.property-card {
+    flex-direction: row; /* Layout content horizontally within the card */
+}
+
+/* Desktop-specific styles */
+@media (min-width: 992px) {
+    .property-content-layout {
+        flex-direction: row; /* Changes to a row layout on desktop */
+        align-items: flex-start; /* Aligns the tops of the two columns */
+    }
+
+    .property-details-main {
+        flex: 2; /* Main content takes up more space */
+    }
+
+    .property-details-sidebar {
+        flex: 1; /* Sidebar takes up less space */
+        position: sticky; /* Keeps the sidebar visible when the user scrolls */
+        top: 20px; /* Adjust as needed */
+    }
+    
+    .property-carousel {
+        flex-direction: column; /* Stacks cards vertically in the sidebar */
+    }
+
+    .property-card {
+        flex-direction: row; /* Layout content horizontally within the card */
+    }
+}
+
+main {
+    margin-top: 150px;
+}
+
+
+/* Overall page container, applies the 15% side spacing on desktop */
+.property-details-page {
+  padding: 0 15%;
+}
+
+/* Main content layout using Flexbox */
+.property-content-layout {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1400px;
+  margin: 0 auto;
+  gap: 40px;
+  padding: 20px 0;
+}
+
+/* Left Column: Property Details */
+.property-details-main {
+  flex-basis: 65%;
+}
+
+/* Right Column: Sidebar */
+.property-details-sidebar {
+  flex-basis: 35%;
+  position: relative;
+  /* Add padding to account for the separator */
+  padding-left: 40px;
+}
+
+/* Vertical Separator */
+.property-details-sidebar::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background-color: #ddd;
+}
+
+/* Headings and Titles */
+h1.property-title {
+  font-size: 1.5em;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.section-title {
+  font-size: 1.8em;
+  color: #555;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+/* Responsive design for tablets and mobile */
+@media (max-width: 1024px) {
+  .property-details-page {
+    padding: 0 5%;
+  }
+
+  .property-content-layout {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .property-details-main,
+  .property-details-sidebar {
+    flex-basis: auto;
+    width: 100%;
+    padding: 0;
+  }
+
+  .property-details-sidebar::before {
+    display: none; /* Hide the separator on mobile to save space */
+  }
+}
+
+/* Additional styling for images and buttons */
+
+
+.gallery-thumb {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.gallery-thumb:hover {
+  transform: scale(1.02);
+}
+
+
+
+.interest-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Modal and Lightbox Styles */
+.modal-content, .lightbox-content {
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .property-gallery {
+    display: flex;
+    overflow-x: scroll;
+    white-space: nowrap;
+    padding-bottom: 15px; /* Adds space for the scrollbar on some browsers */
+    -webkit-overflow-scrolling: touch; /* Improves scrolling performance on iOS */
+    scrollbar-width: none; /* Hides scrollbar for Firefox */
+  }
+
+  .property-gallery::-webkit-scrollbar {
+    display: none; /* Hides scrollbar for WebKit browsers (Chrome, Safari) */
+  }
+
+  .gallery-thumb {
+    flex-shrink: 0; /* Prevents images from shrinking */
+    width: 200px; /* Set a fixed width for each image */
+    height: auto;
+    margin-right: 10px; /* Adds space between images */
+  }
+   .recently-viewed {
+        text-align: center; /* This centers the "Recently Viewed" heading */
+        margin-left:15px!important;
+        margin-right:15px!important;
+        padding: 5px!important;
+    }
+
+    .recent-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center; /* This is the key property to center the items */
+        gap: 15px; /* Adds spacing between the cards */
+    }
+
+    .recent-card {
+        text-align: left; /* Aligns text back to the left inside the card */
+    }
+    main
+    {
+        margin-top:100px!important;
+    }
+}
+.recent-card h3 {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+}
+
+
+.similar-properties-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.similar-properties-header .section-title {
+    font-size: 1.8em;
+    font-weight: 500;
+    margin: 0;
+    color: #333;
+    border-bottom: none; /* Remove the bottom border from the heading */
+}
+
+.section-description {
+    font-size: 1em;
+    font-weight: 300;
+    color: #666;
+    margin-top: 10px;
+}
+
+.help-section {
+    text-align: center;
+    padding: 60px 40px; /* Increased padding for more breathing room */
+    margin-top: 60px; /* Adds more space from the section above it */
+    background-color: #f7f7f7; /* A slightly darker off-white for contrast */
+    border-radius: 10px; /* Rounded corners for a modern look */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08); /* Soft, subtle shadow for depth */
+}
+
+.help-title {
+    
+    font-size: 2.5em; /* Larger size to grab attention */
+    font-weight: 500;
+    color: #333; /* A professional, dark gray */
+    margin-bottom: 10px;
+    letter-spacing: 1px; /* Subtle spacing for refinement */
+}
+
+.help-text {
+    
+    font-size: 1.1em; /* Slightly larger text for better readability */
+    font-weight: 300;
+    color: #666;
+    max-width: 650px; /* Wider text block for a balanced look */
+    margin: 0 auto 25px; /* Adds space below the text */
+    line-height: 1.6; /* Increased line height for elegance */
+}
+
+.help-btn {
+    display: inline-block;
+    padding: 15px 40px; /* Larger padding for a more substantial button */
+    background-color: var(--logo-red); /* A sophisticated gold color */
+    color: #fff;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    border-radius: 50px; /* A pill shape for a contemporary touch */
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.help-btn:hover {
+    background-color: var(--logo-blue); /* Darker gold on hover */
+    transform: translateY(-2px); /* Lifts the button slightly on hover */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}

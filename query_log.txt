@@ -1,0 +1,42 @@
+SELECT * FROM property_gallery WHERE slug = 68SELECT * FROM property_gallery WHERE slug = '68b9a1fa07922'2025-09-04 16:43:42 - SQL Template: SELECT p.slug, p.title, p.city, p.locality, p.type, p.status, p.price, p.bedrooms, p.bathrooms, p.built_area, p.plot_area, p.thumbnail_image, p.agent_name, p.agent_contact 
+        FROM properties p
+        WHERE 1=1 AND p.status = ? AND p.city = ? ORDER BY p.date_listed DESC - Params: ["rent","Madurai"]
+2025-09-04 16:49:14 - SQL Template: SELECT p.slug, p.title, p.city, p.locality, p.type, p.status, p.price, p.bedrooms, p.bathrooms, p.built_area, p.plot_area, p.thumbnail_image, p.agent_name, p.agent_contact 
+        FROM properties p
+        WHERE 1=1 AND p.status = ? AND p.city = ? ORDER BY p.date_listed DESC - Params: ["rent","Madurai"]
+2025-09-04 16:56:25 - SQL Template: SELECT p.slug, p.title, p.city, p.locality, p.type, p.status, p.price, p.bedrooms, p.bathrooms, p.built_area, p.plot_area, p.thumbnail_image, p.agent_name, p.agent_contact 
+        FROM properties p
+        WHERE 1=1 AND p.status = ? AND p.city = ? ORDER BY p.date_listed DESC - Params: ["rent","Madurai"]
+2025-09-04 17:01:58 - SQL Template: SELECT p.slug, p.title, p.city, p.locality, p.type, p.status, p.price, p.bedrooms, p.bathrooms, p.built_area, p.plot_area, p.thumbnail_image, p.agent_name, p.agent_contact 
+        FROM properties p
+        WHERE 1=1 AND p.status = ? AND p.city = ? ORDER BY p.date_listed DESC - Params: ["rent","Madurai"]
+2025-09-04 17:03:06 - SQL Template: SELECT p.slug, p.title, p.city, p.locality, p.type, p.status, p.price, p.bedrooms, p.bathrooms, p.built_area, p.plot_area, p.thumbnail_image, p.agent_name, p.agent_contact 
+        FROM properties p
+        WHERE 1=1 AND p.status = ? AND p.city = ? ORDER BY p.date_listed DESC - Params: ["rent","Madurai"]
+2025-09-04 17:05:24 - SQL Template: SELECT p.slug, p.title, p.city, p.locality, p.type, p.status, p.price, p.bedrooms, p.bathrooms, p.built_area, p.plot_area, p.thumbnail_image, p.agent_name, p.agent_contact 
+        FROM properties p
+        WHERE 1=1 AND p.status = ? AND p.city = ? ORDER BY p.date_listed DESC - Params: ["buy","Madurai"]
+2025-09-04 17:05:28 - SQL Template: SELECT p.slug, p.title, p.city, p.locality, p.type, p.status, p.price, p.bedrooms, p.bathrooms, p.built_area, p.plot_area, p.thumbnail_image, p.agent_name, p.agent_contact 
+        FROM properties p
+        WHERE 1=1 AND p.status = ? AND p.city = ? ORDER BY p.date_listed DESC - Params: ["rent","Madurai"]
+2025-09-04 17:12:12 - SQL Template: SELECT p.slug, p.title, p.city, p.locality, p.type, p.status, p.price, p.bedrooms, p.bathrooms, p.built_area, p.plot_area, p.thumbnail_image, p.agent_name, p.agent_contact 
+        FROM properties p
+        WHERE 1=1 AND p.status = ? AND p.city = ? ORDER BY p.date_listed DESC - Params: ["rent","Madurai"]
+2025-09-04 17:12:49 - SQL Template: SELECT p.slug, p.title, p.city, p.locality, p.type, p.status, p.price, p.bedrooms, p.bathrooms, p.built_area, p.plot_area, p.thumbnail_image, p.agent_name, p.agent_contact 
+        FROM properties p
+        WHERE 1=1 AND p.status = ? AND p.city = ? ORDER BY p.date_listed DESC - Params: ["rent","Madurai"]
+2025-09-04 17:18:14 - SQL Template: SELECT p.slug, p.title, p.city, p.locality, p.type, p.status, p.price, p.bedrooms, p.bathrooms, p.built_area, p.plot_area, p.thumbnail_image, p.agent_name, p.agent_contact 
+        FROM properties p
+        WHERE 1=1 AND p.status = ? AND p.city = ? ORDER BY p.date_listed DESC - Params: ["rent","Madurai"]
+2025-09-05 07:43:56 - SQL Template: SELECT p.slug, p.title, p.city, p.locality, p.type, p.status, p.price, p.bedrooms, p.bathrooms, p.built_area, p.plot_area, p.thumbnail_image, p.agent_name, p.agent_contact 
+        FROM properties p
+        WHERE 1=1 AND p.status = ? AND p.city = ? ORDER BY p.date_listed DESC - Params: ["rent","Madurai"]
+2025-09-05 07:49:39 - SQL Template: SELECT p.slug, p.title, p.city, p.locality, p.type, p.status, p.price, p.bedrooms, p.bathrooms, p.built_area, p.plot_area, p.thumbnail_image, p.agent_name, p.agent_contact 
+        FROM properties p
+        WHERE 1=1 AND p.status = ? AND p.city = ? ORDER BY p.date_listed DESC - Params: ["rent","Madurai"]
+2025-09-05 08:07:37 - SQL Template: SELECT p.slug, p.title, p.city, p.locality, p.type, p.status, p.price, p.bedrooms, p.bathrooms, p.built_area, p.plot_area, p.thumbnail_image, p.agent_name, p.agent_contact 
+        FROM properties p
+        WHERE 1=1 AND p.status = ? AND p.city = ? ORDER BY p.date_listed DESC - Params: ["rent","Madurai"]
+2025-09-06 14:52:24 - SQL Template: SELECT p.slug, p.title, p.city, p.locality, p.type, p.status, p.price, p.bedrooms, p.bathrooms, p.built_area, p.plot_area, p.thumbnail_image, p.agent_name, p.agent_contact 
+        FROM properties p
+        WHERE 1=1 AND p.status = ? AND p.city = ? ORDER BY p.date_listed DESC - Params: ["rent","Madurai"]
